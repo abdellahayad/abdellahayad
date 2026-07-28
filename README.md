@@ -11,3 +11,6 @@ I am , a Member in 42-network
 ![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-%23000000.svg?style=for-the-badge&logo=leetcode&logoColor=yellow)
+
+
+[![aayad's 42 stats](https://badge.mediaplus.ma/darkblue/aayad)](https://github.com/oakoudad/badge42)
