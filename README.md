@@ -15,33 +15,6 @@ I build web applications with React and Laravel, and I have a strong base in sys
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayadabdellah08@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/abdullaah.ayad/)
 
-## 🚀 Projects
-
-### [Amodoo](https://github.com/abdellahayad/amodoo) - Trip planning platform
-*Team of four, Project Manager and Developer, 2026*
-- Web application with a React frontend and a Laravel REST API
-- Trips with member roles, shared itineraries, friends, real-time chat and notifications
-- MySQL database, with the full stack running in Docker Compose
-
-### [Webserv](https://github.com/abdellahayad/webserver-42) - HTTP server in C++
-*Team project, 2026*
-- HTTP/1.1 server written from scratch with non-blocking sockets and epoll
-- Request parsing, static files, uploads, CGI scripts, cookies and sessions
-
-### [Inception](https://github.com/abdellahayad/inception) - Docker infrastructure
-*2026*
-- Nginx, WordPress and MariaDB in separate containers built on custom Debian images
-- SSL/TLS, private networks, persistent volumes and Docker secrets
-
-### [Minishell](https://github.com/abdellahayad/Minishell) - UNIX shell in C
-*Team project, 2025*
-- Pipes, redirections, heredocs, variable expansion and built-in commands
-- Process creation with fork and execve, and signal handling
-
-### [cub3D](https://github.com/abdellahayad/cub3d-1337) - 3D raycasting engine in C
-*2025*
-- First-person 3D maze drawn with raycasting
-
 ## 💻 Tech Stack
 
 **Languages**
