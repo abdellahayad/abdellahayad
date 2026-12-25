@@ -1,16 +1,24 @@
-# 💫 About Me:
-I am , a Member in 42-network
+# Abdellah Ayad
 
+**Software developer | 42 Network**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/abdullaah.ayad/?next=%2F) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdellah-ayad/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayadabdellah08@gmail.com) 
+I build servers, shells and web applications, with a focus on how things work underneath. At 42 I started with my own C library, then moved on to a shell, a raycasting engine and an HTTP server. More recently I've worked across the full stack, from containerised infrastructure to a web application built with a team of four.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-%23000000.svg?style=for-the-badge&logo=leetcode&logoColor=yellow)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/abdellah-ayad/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:ayadabdellah08@gmail.com)
 
+## Selected projects
 
-[![aayad's 42 stats](https://badge.mediaplus.ma/darkblue/aayad)](https://github.com/oakoudad/badge42)
+| Project | Description | Built with |
+| --- | --- | --- |
+| [amodoo](https://github.com/abdellahayad/amodoo) | Collaborative trip planner with shared itineraries and real-time chat, built by a team of four | JavaScript, Laravel, MySQL, Docker |
+| [webserv](https://github.com/abdellahayad/webserver-42) | Event-driven HTTP/1.1 server with non-blocking sockets, uploads, CGI, cookies and sessions | C++, epoll |
+| [Minishell](https://github.com/abdellahayad/Minishell) | Bash-like shell with pipes, redirections, heredocs, variable expansion and signal handling | C |
+| [Inception](https://github.com/abdellahayad/inception) | Web stack built from scratch, with each service isolated in its own container | Docker, Nginx, WordPress, MariaDB |
+| [cub3D](https://github.com/abdellahayad/cub3d-1337) | First-person 3D maze drawn with raycasting | C |
+
+## Skills
+
+- **Languages:** C, C++, JavaScript, Bash, HTML, CSS
+- **Systems:** processes, threads, signals, sockets, event loops with epoll
+- **Tools:** Git, Make, Docker, Docker Compose, Nginx
