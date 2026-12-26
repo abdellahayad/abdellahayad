@@ -9,6 +9,8 @@ I build web applications with React and Laravel, and I have a strong base in sys
 - 💼 Open to internship opportunities
 - 🗣️ Arabic (native), English and French (intermediate)
 
+[![42 badge](https://flexinette.com/b/X0ij04aduwgnZJ)](https://flexinette.com)
+
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdellah-ayad/)
