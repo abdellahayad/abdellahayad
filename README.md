@@ -11,6 +11,7 @@ I build web applications with React and Laravel, and I have a strong base in sys
 
 ## 🌐 Socials
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23B3331E.svg?style=for-the-badge&logo=githubpages&logoColor=white)](https://abdellahayad.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdellah-ayad/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayadabdellah08@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/abdullaah.ayad/)
