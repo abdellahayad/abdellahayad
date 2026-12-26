@@ -1,3 +1,5 @@
+[![42 badge](https://flexinette.com/b/X0ij04aduwgnZJ)](https://flexinette.com)
+
 # 💫 About Me
 
 Hi, I'm **Abdellah Ayad**, a software engineering student at **1337 Coding School (42 Network)** and a full-stack web developer.
@@ -8,8 +10,6 @@ I build web applications with React and Laravel, and I have a strong base in sys
 - 🎓 Software Engineering Program at 1337, since September 2024
 - 💼 Open to internship opportunities
 - 🗣️ Arabic (native), English and French (intermediate)
-
-[![42 badge](https://flexinette.com/b/X0ij04aduwgnZJ)](https://flexinette.com)
 
 ## 🌐 Socials
 
