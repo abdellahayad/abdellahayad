@@ -1,5 +1,3 @@
-[![42 badge](https://flexinette.com/b/X0ij04aduwgnZJ)](https://flexinette.com)
-
 # 💫 About Me
 
 Hi, I'm **Abdellah Ayad**, a software engineering student at **1337 Coding School (42 Network)** and a full-stack web developer.
@@ -43,3 +41,5 @@ I build web applications with React and Laravel, and I have a strong base in sys
 ![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+[![42 badge](https://flexinette.com/b/X0ij04aduwgnZJ)](https://flexinette.com)
