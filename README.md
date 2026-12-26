@@ -42,4 +42,6 @@ I build web applications with React and Laravel, and I have a strong base in sys
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+## 🎓 My 42 Journey
+
 [![42 badge](https://flexinette.com/b/X0ij04aduwgnZJ)](https://flexinette.com)
